@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nandai | Cinematic Experience</title>
+    <!-- Fallback for Aspekta since it's a custom font -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="sticky-nav">
+        <div class="logo">
+            <span class="live-dot"></span>
+            NANDAI
+        </div>
+        <div class="nav-links">
+            <a href="#work">COLLECTION</a>
+            <a href="#pricing">ESTIMATE</a>
+            <a href="#about">ABOUT</a>
+        </div>
+        <a href="https://wa.me/919503042491?text=Hi! I would like to order a masterpiece cake." target="_blank"
+            class="cta-button">ORDER NOW</a>
+    </nav>
+
+    <!-- Festival Banner -->
+    <div class="festival-banner">
+        <span>✨ FESTIVAL SPECIALS: PRE-BOOK YOUR DIWALI HAMPERS NOW! 50% ADVANCE TO CONFIRM. ✨</span>
+    </div>
+
+    <section class="hero-section">
+        <div class="background-text" id="bgText">NANDAI</div>
+        <div class="cube-container">
+            <div class="cube-wrapper" id="cubeWrapper">
+                <div class="cube-face front">
+                    <img src="hero_cake.png" alt="Front">
+                    <h2>SPECIALS</h2>
+                </div>
+                <div class="cube-face top">
+                    <img src="cake_chocolate.png" alt="Top">
+                    <h2>CHOCOLATE</h2>
+                </div>
+                <div class="cube-face back">
+                    <img src="cake_strawberry.png" alt="Back">
+                    <h2>BERRY</h2>
+                </div>
+                <div class="cube-face bottom">
+                    <img src="cake_wedding.png" alt="Bottom">
+                    <h2>WEDDING</h2>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Builder: How to Order -->
+    <section class="how-to-order">
+        <div class="container">
+            <h2 class="section-title small-title">HOW TO ORDER</h2>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>WHATSAPP</h3>
+                    <p>Select your masterpiece and message us.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>50% ADVANCE</h3>
+                    <p>Secure your booking with partial payment.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>DELIVERY</h3>
+                    <p>Freshly baked and delivered to your doorstep.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalogue with Filters -->
+    <section id="work" class="case-studies">
+        <div class="container">
+            <h2 class="section-title">THE COLLECTION</h2>
+
+            <div class="filters">
+                <div
+                    style="text-align: center; margin-bottom: 2rem; color: var(--success-green); font-weight: 700; letter-spacing: 0.05em; padding: 1rem; border: 1px solid rgba(34, 197, 94, 0.3); border-radius: 8px; background: rgba(34, 197, 94, 0.05);">
+                    🌱 100% PURE VEG (EGGLESS) BY DEFAULT. EGG CUSTOMIZATION AVAILABLE ON REQUEST.
+                </div>
+                <div class="filter-group">
+                    <span class="filter-label">OCCASION:</span>
+                    <button class="filter-btn active" data-filter="all">ALL</button>
+                    <button class="filter-btn" data-filter="birthday">BIRTHDAY</button>
+                    <button class="filter-btn" data-filter="wedding">WEDDING</button>
+                    <button class="filter-btn" data-filter="anniversary">ANNIVERSARY</button>
+                    <button class="filter-btn" data-filter="festival">FESTIVAL</button>
+                </div>
+                <div class="filter-group">
+                    <span class="filter-label">FLAVOUR:</span>
+                    <button class="filter-btn" data-filter="chocolate">CHOCOLATE</button>
+                    <button class="filter-btn" data-filter="vanilla">VANILLA</button>
+                    <button class="filter-btn" data-filter="red-velvet">RED VELVET</button>
+                    <button class="filter-btn" data-filter="butterscotch">BUTTERSCOTCH</button>
+                    <button class="filter-btn" data-filter="paan">PAAN</button>
+                    <button class="filter-btn" data-filter="gulab-jamun">GULAB JAMUN</button>
+                </div>
+            </div>
+
+            <div class="catalogue-grid">
+                <!-- Card 1: Red Velvet Dream -->
+                <div class="project-card" data-category="red-velvet anniversary">
+                    <div class="diet-tag eggless" title="Eggless"></div>
+                    <img src="redvelvet.png" alt="Red Velvet Dream">
+                    <div class="card-info">
+                        <h3>Red Velvet Dream</h3>
+                        <div class="weight-options">
+                            <select class="weight-select" data-cake="Red Velvet Dream">
+                                <option value="0.5kg (4-6 people) - ₹950">0.5 kg (4-6 pax) - ₹950</option>
+                                <option value="1.0kg (10-12 people) - ₹1800">1.0 kg (10-12 pax) - ₹1800</option>
+                            </select>
+                        </div>
+                        <button class="pre-order-btn">PRE-ORDER</button>
+                    </div>
+                </div>
+
+                <!-- Card 2: Butterscotch Delight -->
+                <div class="project-card" data-category="butterscotch birthday">
+                    <div class="diet-tag eggless" title="Eggless"></div>
+                    <img src="butterscotch.png" alt="Butterscotch Delight">
+                    <div class="card-info">
+                        <h3>Butterscotch Delight</h3>
+                        <div class="weight-options">
+                            <select class="weight-select" data-cake="Butterscotch Delight">
+                                <option value="0.5kg (4-6 people) - ₹800">0.5 kg (4-6 pax) - ₹800</option>
+                                <option value="1.0kg (10-12 people) - ₹1500">1.0 kg (10-12 pax) - ₹1500</option>
+                            </select>
+                        </div>
+                        <button class="pre-order-btn">PRE-ORDER</button>
+                    </div>
+                </div>
+
+                <!-- Card 3: Royal Paan Fusion -->
+                <div class="project-card" data-category="paan festival wedding">
+                    <div class="diet-tag eggless" title="Eggless"></div>
+                    <img src="royalpaan.png" alt="Royal Paan Fusion">
+                    <div class="card-info">
+                        <h3>Royal Paan Fusion</h3>
+                        <div class="weight-options">
+                            <select class="weight-select" data-cake="Royal Paan Fusion">
+                                <option value="1.0kg (10-12 people) - ₹2200">1.0 kg (10-12 pax) - ₹2200</option>
+                                <option value="1.5kg (15-18 people) - ₹3200">1.5 kg (15-18 pax) - ₹3200</option>
+                            </select>
+                        </div>
+                        <button class="pre-order-btn">PRE-ORDER</button>
+                    </div>
+                </div>
+
+                <!-- Card 4: Gulab Jamun Cake -->
+                <div class="project-card" data-category="gulab-jamun festival">
+                    <div class="diet-tag eggless" title="Eggless"></div>
+                    <img src="gulabjamun.png" alt="Gulab Jamun Cake">
+                    <div class="card-info">
+                        <h3>Gulab Jamun Cake</h3>
+                        <div class="weight-options">
+                            <select class="weight-select" data-cake="Gulab Jamun Cake">
+                                <option value="1.0kg (10-12 people) - ₹2100">1.0 kg (10-12 pax) - ₹2100</option>
+                                <option value="2.0kg (20-25 people) - ₹4000">2.0 kg (20-25 pax) - ₹4000</option>
+                            </select>
+                        </div>
+                        <button class="pre-order-btn">PRE-ORDER</button>
+                    </div>
+                </div>
+
+                <!-- Card 5: Vanilla Bean Classic -->
+                <div class="project-card" data-category="vanilla birthday">
+                    <div class="diet-tag eggless" title="Eggless"></div>
+                    <img src="vanilla.png" alt="Vanilla Bean Classic">
+                    <div class="card-info">
+                        <h3>Vanilla Bean Classic</h3>
+                        <div class="weight-options">
+                            <select class="weight-select" data-cake="Vanilla Bean Classic">
+                                <option value="0.5kg (4-6 people) - ₹750">0.5 kg (4-6 pax) - ₹750</option>
+                                <option value="1.0kg (10-12 people) - ₹1400">1.0 kg (10-12 pax) - ₹1400</option>
+                            </select>
+                        </div>
+                        <button class="pre-order-btn">PRE-ORDER</button>
+                    </div>
+                </div>
+
+                <!-- Card 6: Espresso Coffee Cake -->
+                <div class="project-card" data-category="chocolate anniversary">
+                    <div class="diet-tag eggless" title="Eggless"></div>
+                    <img src="espresso.png" alt="Espresso Coffee Cake">
+                    <div class="card-info">
+                        <h3>Espresso Coffee Cake</h3>
+                        <div class="weight-options">
+                            <select class="weight-select" data-cake="Espresso Coffee Cake">
+                                <option value="1.0kg (10-12 people) - ₹1850">1.0 kg (10-12 pax) - ₹1850</option>
+                            </select>
+                        </div>
+                        <button class="pre-order-btn">PRE-ORDER</button>
+                    </div>
+                </div>
+
+                <!-- Card 7: Mango Mousse Cake -->
+                <div class="project-card" data-category="vanilla birthday festival">
+                    <div class="diet-tag eggless" title="Eggless"></div>
+                    <img src="mango.png" alt="Mango Mousse Cake">
+                    <div class="card-info">
+                        <h3>Mango Mousse Cake</h3>
+                        <div class="weight-options">
+                            <select class="weight-select" data-cake="Mango Mousse Cake">
+                                <option value="1.0kg (10-12 people) - ₹1950">1.0 kg (10-12 pax) - ₹1950</option>
+                            </select>
+                        </div>
+                        <button class="pre-order-btn">PRE-ORDER</button>
+                    </div>
+                </div>
+
+                <!-- Card 8: Black Forest Gateau -->
+                <div class="project-card" data-category="chocolate anniversary">
+                    <div class="diet-tag eggless" title="Eggless"></div>
+                    <img src="blackforest.png" alt="Black Forest Gateau">
+                    <div class="card-info">
+                        <h3>Black Forest Gateau</h3>
+                        <div class="weight-options">
+                            <select class="weight-select" data-cake="Black Forest Gateau">
+                                <option value="1.0kg (10-12 people) - ₹1700">1.0 kg (10-12 pax) - ₹1700</option>
+                                <option value="2.0kg (20-25 people) - ₹3200">2.0 kg (20-25 pax) - ₹3200</option>
+                            </select>
+                        </div>
+                        <button class="pre-order-btn">PRE-ORDER</button>
+                    </div>
+                </div>
+
+                <!-- Card 9: Pistachio Rose Elegance -->
+                <div class="project-card" data-category="vanilla wedding">
+                    <div class="diet-tag eggless" title="Eggless"></div>
+                    <img src="pistachio.png" alt="Pistachio Rose Elegance">
+                    <div class="card-info">
+                        <h3>Pistachio Rose Elegance</h3>
+                        <div class="weight-options">
+                            <select class="weight-select" data-cake="Pistachio Rose Elegance">
+                                <option value="2.0kg (20-25 people) - ₹4800">2.0 kg (20-25 pax) - ₹4800</option>
+                                <option value="3.0kg (35-40 people) - ₹6800">3.0 kg (35-40 pax) - ₹6800</option>
+                            </select>
+                        </div>
+                        <button class="pre-order-btn">PRE-ORDER</button>
+                    </div>
+                </div>
+
+                <!-- Card 10: Rainbow Funfetti -->
+                <div class="project-card" data-category="vanilla birthday">
+                    <div class="diet-tag eggless" title="Eggless"></div>
+                    <img src="rainbowfunfetti.png" alt="Rainbow Funfetti">
+                    <div class="card-info">
+                        <h3>Rainbow Funfetti</h3>
+                        <div class="weight-options">
+                            <select class="weight-select" data-cake="Rainbow Funfetti">
+                                <option value="1.0kg (10-12 people) - ₹1600">1.0 kg (10-12 pax) - ₹1600</option>
+                                <option value="1.5kg (15-18 people) - ₹2300">1.5 kg (15-18 pax) - ₹2300</option>
+                            </select>
+                        </div>
+                        <button class="pre-order-btn">PRE-ORDER</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Builder: About & Reviews -->
+    <section id="about" class="trust-section">
+        <div class="container split-layout">
+            <div class="about-baker">
+                <h2 class="section-title small-title">THE BAKER</h2>
+                <div class="baker-card">
+                    <div class="baker-photo"></div>
+                    <div class="baker-story">
+                        <p>Every masterpiece is crafted with passion in our kitchen. From conceptualization to the final
+                            gold-leaf touch, we believe in elevating Indian celebrations with modern brutalist artistry.
+                            Over 500+ happy clients.</p>
+                        <h4>- Chef Nandai</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="customer-reviews">
+                <h2 class="section-title small-title">REVIEWS</h2>
+                <div class="review-card">
+                    <p>"The architectural wedding cake was the centerpiece of our event. Absolutely stunning and
+                        delicious!"</p>
+                    <span class="reviewer">- Anjali S.</span>
+                </div>
+                <div class="review-card">
+                    <p>"Loved the eggless dark chocolate option. Perfect for my father's birthday."</p>
+                    <span class="reviewer">- Rahul M.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing-section">
+        <div class="glow-bg"></div>
+        <div class="container">
+            <h2 class="section-title">ESTIMATE</h2>
+            <div class="pricing-cards">
+                <div class="price-card side-card">
+                    <h3>STARTER</h3>
+                    <p>Essential masterpieces for small events.</p>
+                </div>
+                <div class="price-card growth-card">
+                    <h3>GROWTH</h3>
+                    <p>Advanced creations for grand celebrations.</p>
+                </div>
+                <div class="price-card side-card">
+                    <h3>PRO</h3>
+                    <p>Premium architectural cake designs.</p>
+                </div>
+            </div>
+
+            <div class="calculator-container">
+                <div class="calculator-display">
+                    ₹<span id="priceDisplay">6250</span>
+                </div>
+                <input type="range" id="priceSlider" min="10" max="100" value="50" class="custom-slider">
+                <p class="calc-label">ESTIMATED COST FOR LARGE EVENTS</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="massive-footer">
+        <h2>ELEVATE</h2>
+        <div class="footer-info">
+            <p>FSSAI: 100230XXXXXX123</p>
+            <p>&copy; 2026 Nandai Bakery</p>
+        </div>
+    </footer>
+
+    <!-- Order Modal -->
+    <div id="orderModal" class="modal-overlay">
+        <div class="modal-content glass-panel">
+            <button class="close-modal">&times;</button>
+            <h3>BOOK YOUR ORDER</h3>
+            <p class="notice">🚨 Advance Notice: Orders must be placed 24-48 hours ahead.</p>
+
+            <form id="orderForm">
+                <input type="hidden" id="selectedCakeName" value="">
+                <input type="hidden" id="selectedCakeDetails" value="">
+
+                <div class="input-group pincode-group">
+                    <input type="text" id="pincode" placeholder="Delivery Pincode (e.g. 400001)" required>
+                    <button type="button" id="checkPincode">Verify</button>
+                </div>
+                <span id="pincodeStatus" class="status-msg"></span>
+
+                <div class="input-group">
+                    <label>Delivery Date</label>
+                    <input type="date" id="deliveryDate" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Reference Photo (Optional)</label>
+                    <input type="file" id="referencePhoto" accept="image/*">
+                </div>
+
+                <div class="payment-info">
+                    <p><strong>Advance Payment:</strong> 50% required to confirm booking.</p>
+                    <div class="qr-placeholder">UPI QR CODE</div>
+                </div>
+
+                <div style="display: flex; gap: 1rem; margin-top: 1.5rem;">
+                    <button type="button" class="cta-button submit-direct-btn" disabled style="flex: 1;">PLACE
+                        DIRECTLY</button>
+                    <button type="submit" class="cta-button submit-order-btn" disabled
+                        style="flex: 1; background: transparent; border: 1px solid var(--primary-color); color: var(--primary-color);">VIA
+                        WHATSAPP</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919503042491?text=Hi! I want to order a cake." class="floating-wa" target="_blank">
+        <svg viewBox="0 0 32 32" width="32" height="32" fill="white">
+            <path
+                d="M16 2a13 13 0 0 0-10.87 20.15L3.5 28.5l6.5-1.63A12.94 12.94 0 0 0 16 28a13 13 0 0 0 0-26zm0 23.5a10.5 10.5 0 0 1-5.36-1.46l-.38-.23-3.95.98.99-3.85-.25-.4A10.5 10.5 0 1 1 16 25.5zm5.78-7.8c-.32-.16-1.88-.93-2.17-1.04-.3-.1-.5-.16-.72.16-.2.32-.82 1.04-1 1.25-.18.2-.38.23-.7.07-1.4-.66-2.58-1.5-3.6-2.9-.22-.3-.02-.47.14-.62.14-.14.32-.37.48-.56.16-.2.2-.32.32-.54.12-.2.06-.4-.02-.56-.08-.16-.72-1.74-1-2.38-.26-.63-.53-.54-.72-.54h-.62c-.22 0-.58.08-.88.42-.3.32-1.16 1.13-1.16 2.76 0 1.63 1.18 3.2 1.34 3.42.16.2 2.34 3.58 5.66 5.02 2.2.96 3.02 1.04 4.14.88 1.25-.18 2.68-1.1 3.06-2.16.38-1.06.38-1.96.26-2.16-.1-.2-.4-.32-.72-.48z" />
+        </svg>
+    </a>
+
+    <!-- GSAP for smooth 3D animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
